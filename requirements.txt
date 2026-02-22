@@ -1,0 +1,6 @@
+pandas
+psycopg2-binary
+apache-airflow==2.9.3
+requests
+beautifulsoup4
+lxml
